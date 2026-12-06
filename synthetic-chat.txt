@@ -1,0 +1,5 @@
+12/6/26, 17:04 - Messages are end-to-end encrypted.
+12/6/26, 17:05 - Mira Example: My QA inbox is mira@example.invalid
+Continuation with +1-202-555-0100
+[12/6/26, 17:06:05] Jules Example: Attached: invoice-synthetic.pdf
+12/6/26, 17:07 - Mira Example: Confirmed

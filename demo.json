@@ -1,0 +1,31 @@
+{
+  "format": "chat-fixture/v1",
+  "ignored_prefix_lines": 0,
+  "participants": 2,
+  "records": [
+    {
+      "seq": 1,
+      "kind": "system",
+      "actor": null,
+      "line_count": 1
+    },
+    {
+      "seq": 2,
+      "kind": "message",
+      "actor": "person-1",
+      "line_count": 2
+    },
+    {
+      "seq": 3,
+      "kind": "message",
+      "actor": "person-2",
+      "line_count": 1
+    },
+    {
+      "seq": 4,
+      "kind": "message",
+      "actor": "person-1",
+      "line_count": 1
+    }
+  ]
+}
